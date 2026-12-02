@@ -48,7 +48,7 @@ At the **"Send message and wait for response"** Gmail node. It emails the pulse 
 
 ## How to run
 
-1. Import `kuvera_weekly_pulse_m5.json` into n8n (Cloud or self-hosted).
+1. Import `Kuvera Weekly Pulse – M5.json` into n8n (Cloud or self-hosted).
 2. Connect credentials: **Google Drive**, **Google Docs**, **Gmail** (OAuth) and **Google Gemini** (API key from aistudio.google.com). Credentials are not included in the export.
 3. Upload `kuvera_reviews_12wk.csv` to Drive and select it in the **Download file** node.
 4. Create a Google Doc for the log and paste its URL into **Update a document**.
@@ -59,7 +59,7 @@ At the **"Send message and wait for response"** Gmail node. It emails the pulse 
 
 | Path | What it is |
 |---|---|
-| `kuvera_weekly_pulse_m5.json` | Exported n8n workflow |
+| `Kuvera Weekly Pulse – M5.json` | Exported n8n workflow |
 | `kuvera_reviews_12wk.csv` | 406 Google Play reviews, 8 Sep – 30 Nov 2026 (no usernames) |
 | `weekly_pulse_2026-12-02.md` | Weekly pulse + fee explainer from a real run |
 | `doc_log_entry.md` | The entry appended to the Google Doc |
