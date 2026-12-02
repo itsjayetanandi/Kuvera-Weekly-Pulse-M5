@@ -11,7 +11,7 @@ An n8n workflow that turns raw Kuvera app reviews into two outputs: an **interna
 ## What it does
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Manual trigger] --> B[Google Drive: reviews CSV]
   B --> C[Extract CSV: 406 reviews]
   C --> D[Code: combine into one text]
@@ -48,9 +48,9 @@ At the **"Send message and wait for response"** Gmail node. It emails the pulse 
 
 ## How to run
 
-1. Import `workflow/kuvera_weekly_pulse_m5.json` into n8n (Cloud or self-hosted).
+1. Import `kuvera_weekly_pulse_m5.json` into n8n (Cloud or self-hosted).
 2. Connect credentials: **Google Drive**, **Google Docs**, **Gmail** (OAuth) and **Google Gemini** (API key from aistudio.google.com). Credentials are not included in the export.
-3. Upload `data/kuvera_reviews_12wk.csv` to Drive and select it in the **Download file** node.
+3. Upload `kuvera_reviews_12wk.csv` to Drive and select it in the **Download file** node.
 4. Create a Google Doc for the log and paste its URL into **Update a document**.
 5. Set your email in the approval node (**To**) and in **Create a draft** (**To Email**).
 6. Click **Execute workflow**, open the approval email, click **Approve**, then check the Doc and Gmail → Drafts.
@@ -59,13 +59,15 @@ At the **"Send message and wait for response"** Gmail node. It emails the pulse 
 
 | Path | What it is |
 |---|---|
-| `workflow/kuvera_weekly_pulse_m5.json` | Exported n8n workflow |
-| `data/kuvera_reviews_12wk.csv` | 406 Google Play reviews, 8 Sep – 30 Nov 2026 (no usernames) |
-| `outputs/weekly_pulse_2026-12-02.md` | Weekly pulse + fee explainer from a real run |
-| `outputs/doc_log_entry.md` | The entry appended to the Google Doc |
-| `outputs/email_draft.md` | The Gmail draft text |
-| `prompts/prompts_and_code.md` | All prompts and Code-node scripts |
+| `kuvera_weekly_pulse_m5.json` | Exported n8n workflow |
+| `kuvera_reviews_12wk.csv` | 406 Google Play reviews, 8 Sep – 30 Nov 2026 (no usernames) |
+| `weekly_pulse_2026-12-02.md` | Weekly pulse + fee explainer from a real run |
+| `doc_log_entry.md` | The entry appended to the Google Doc |
+| `email_draft.md` | The Gmail draft text |
+| `prompts_and_code.md` | All prompts and Code-node scripts |
 | `sources.md` | Source list (5 URLs) |
+| `doc_log_entry.png` | Screenshot of the appended Google Doc entry |
+| `email_draft.png` | Screenshot of the Gmail draft |
 
 ## Design choices
 
