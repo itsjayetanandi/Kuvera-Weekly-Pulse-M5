@@ -66,8 +66,8 @@ At the **"Send message and wait for response"** Gmail node. It emails the pulse 
 | `email_draft.md` | The Gmail draft text |
 | `prompts_and_code.md` | All prompts and Code-node scripts |
 | `sources.md` | Source list (5 URLs) |
-| `doc_log_entry.png` | Screenshot of the appended Google Doc entry |
-| `email_draft.png` | Screenshot of the Gmail draft |
+| `doc_log_entry_1.png` – `_3.png` | Screenshots of the appended Google Doc entry |
+| `email_draft_1.png`, `email_draft_2.png` | Screenshots of the Gmail draft (not sent) |
 
 ## Design choices
 
